@@ -7,7 +7,7 @@ import {
     OnVenueFoundAtCameraTargetListener, OnBuildingFoundAtCameraTargetListener,
     OnMarkerClickListener, OnMarkerInfoWindowClickListener,
     OnLiveLocationUpdateListener, MPCameraEvent, MPMapStyle, MPCameraUpdate, MPCameraPosition, MPEntity,
-} from "../../index"
+} from "./index"
 import { EventNames } from './EventNames';
 import MPHighlightBehavior from './MPHighlightBehavior';
 import { MPSelectionMode } from './MPSelectionMode';

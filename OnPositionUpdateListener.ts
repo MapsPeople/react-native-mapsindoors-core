@@ -1,4 +1,4 @@
-import { MPPositionResultInterface } from '../../index';
+import { MPPositionResultInterface } from './index';
 
 /**
  * Listener that is invoked when user positioning is updated.

@@ -1,4 +1,4 @@
-import {MPRouteLeg} from '../../index';
+import {MPRouteLeg} from './index';
 
 /**
  * Listener that is invoked during directions when a {@link MPRouteLeg} is selected.

@@ -1,4 +1,4 @@
-import { MPLocation } from '../../index';
+import { MPLocation } from './index';
 
 /**
  * Listener that is invoked when a markers infowindow is clicked.

@@ -1,4 +1,4 @@
-import { MPPoint, MPGeometry, MPPolygon, MPBounds } from "../../index";
+import { MPPoint, MPGeometry, MPPolygon, MPBounds } from "./index";
 import MPUtils from "./MPUtils";
 
 /**

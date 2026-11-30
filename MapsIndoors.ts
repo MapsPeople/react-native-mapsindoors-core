@@ -4,7 +4,7 @@ import {
     MPLocation, MPSolution, MPVenue, MPQuery, MPFilter,
     MPDisplayRule, MPSolutionDisplayRule, MPPositionProviderInterface,
     MPPositionResultInterface, MPUserRole, MPError, MPCategoryCollection, MPUserRoleCollection
-} from "../../index";
+} from "./index";
 import MPBuildingCollection from './MPBuildingCollection';
 import MPVenueCollection from './MPVenueCollection';
 import { EventNames } from './EventNames';
@@ -14,21 +14,20 @@ import { OnBaseMapCacheProgressListener } from './OnBaseMapCacheProgressListener
 const { MapsIndoorsModule } = NativeModules;
 
 /**
- * The published version of the map package this file is bundled into, read from its own
- * package.json rather than kept as a constant so it cannot drift from the released version.
+ * The published version of the map package this core is bundled into. The map package sets it from
+ * its own package.json (see its index.ts): the core is shared, so it cannot know which package or
+ * version it ships in.
  *
  * It is sent on {@link MapsIndoors.load} so the native side can name this wrapper as the component
  * behind the MapsIndoors Insights session. The SDK snapshots the component when the session starts,
  * inside the native load, so the version has to travel on the load call itself.
  */
-const sdkVersion: string = (() => {
-    try {
-        // Resolved relative to this file inside the installed package: <package root>/package.json.
-        return require('../../package.json').version ?? 'unknown';
-    } catch (e) {
-        return 'unknown';
-    }
-})();
+let sdkVersion = 'unknown';
+
+/** @internal Called once by the map package's index.ts. */
+export function setSdkVersion(version: string | undefined): void {
+    sdkVersion = version ?? 'unknown';
+}
 
 /**
  * Main class for accessing data in the MapsIndoors SDK.

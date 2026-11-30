@@ -1,5 +1,5 @@
 import MPUtils from "./MPUtils";
-import { MPSolutionConfig } from "../../index"
+import { MPSolutionConfig } from "./index"
 
 /**
  * A configuration object that governs layer settings for 3D features.

@@ -1,4 +1,4 @@
-import { MPFloorSelectorInterface, MapControl } from "../../index";
+import { MPFloorSelectorInterface, MapControl } from "./index";
 
 /**
  * This configuration object is used when creating a new {@link MapControl} instance.

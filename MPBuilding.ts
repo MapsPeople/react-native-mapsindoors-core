@@ -1,5 +1,5 @@
 import MPEntity from "./MPEntity";
-import { MPPoint, MPPolygon, MPFloor, MPBounds, MPDataField, MPPointParams, MPFloorParams } from "../../index";
+import { MPPoint, MPPolygon, MPFloor, MPBounds, MPDataField, MPPointParams, MPFloorParams } from "./index";
 import MPBuildingInfo, { MPBuildingInfoParams } from "./MPBuildingInfo";
 import { Platform } from "react-native";
 

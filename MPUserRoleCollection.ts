@@ -1,5 +1,5 @@
 import MPCollection from "./MPCollection";
-import MapsIndoors, {MPUserRole} from "../../index";
+import MapsIndoors, {MPUserRole} from "./index";
 
 /**
  * A collection of user role objects fetched from {@link MapsIndoors}. Uses {@link MPUserRole.id} as key.

@@ -1,4 +1,4 @@
-import { MPDataField } from "../../index";
+import { MPDataField } from "./index";
 
 /**
  * An interface describing base properties of entity info collections.

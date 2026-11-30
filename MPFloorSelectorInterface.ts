@@ -1,4 +1,4 @@
-import { MPFloor, OnFloorSelectionChangedListener } from "../../index";
+import { MPFloor, OnFloorSelectionChangedListener } from "./index";
 
 /**
  * Interface used by MapsIndoors to communicate with floor selector UIs.

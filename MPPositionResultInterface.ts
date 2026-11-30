@@ -1,4 +1,4 @@
-import { MPPoint } from "../../index";
+import { MPPoint } from "./index";
 
 /**
  * Interface to deliver a position result to the MapsIndoors SDK.

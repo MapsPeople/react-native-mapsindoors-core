@@ -1,4 +1,4 @@
-import MapControl from "../../index";
+import MapControl from "./index";
 import { Platform } from 'react-native';
 
 /**

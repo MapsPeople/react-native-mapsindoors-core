@@ -1,4 +1,4 @@
-import { MPBuilding } from '../../index';
+import { MPBuilding } from './index';
 
 /**
  * Listener that is invoked when focus changes to a new building within the camera bounds.

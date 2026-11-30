@@ -1,4 +1,4 @@
-import { MPDataField } from "../../index";
+import { MPDataField } from "./index";
 
 /**
  * A category which contains a number of fields

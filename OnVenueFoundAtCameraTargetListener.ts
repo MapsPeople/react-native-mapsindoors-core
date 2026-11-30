@@ -1,4 +1,4 @@
-import { MPVenue } from '../../index';
+import { MPVenue } from './index';
 
 /**
  * Listener that is invoked when focus changes to a new venue within the camera bounds.

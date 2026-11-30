@@ -1,5 +1,5 @@
 import { Platform } from "react-native";
-import { MPRouteProperty, MPRoutePropertyParams, MPRouteCoordinate, MPRouteCoordinateParams } from "../../index";
+import { MPRouteProperty, MPRoutePropertyParams, MPRouteCoordinate, MPRouteCoordinateParams } from "./index";
 
 /**
  * Description placeholder.

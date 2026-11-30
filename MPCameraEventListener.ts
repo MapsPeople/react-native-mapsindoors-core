@@ -1,4 +1,4 @@
-import { MPCameraEvent } from "../../index";
+import { MPCameraEvent } from "./index";
 
 /**
  * Listens for camera events, eg. when the Camera starts or stops moving.

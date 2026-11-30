@@ -1,5 +1,5 @@
 import { NativeModules } from 'react-native';
-import { MPError, MPIconSize } from "../../index";
+import { MPError, MPIconSize } from "./index";
 import { MPIconPlacement } from './MPIconPlacement';
 import { MPLabelType } from './MPLabelType';
 import { MPBadgePosition } from './MPBadgePosition';

@@ -1,5 +1,5 @@
 import { EmitterSubscription, NativeEventEmitter, NativeModules } from 'react-native';
-import { MPCameraViewFitMode, MPDirectionsRendererOptions, MPError, MPRoute, OnLegSelectedListener } from "../../index";
+import { MPCameraViewFitMode, MPDirectionsRendererOptions, MPError, MPRoute, OnLegSelectedListener } from "./index";
 import { EventNames } from './EventNames';
 import { nativeRouteId } from './RouteHandles';
 import { RouteStopIconConfig } from './RouteStopIconConfig';

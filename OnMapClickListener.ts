@@ -1,4 +1,4 @@
-import { MPPoint, MPLocation } from '../../index';
+import { MPPoint, MPLocation } from './index';
 
 /**
  * Listener that is invoked when the map is clicked.

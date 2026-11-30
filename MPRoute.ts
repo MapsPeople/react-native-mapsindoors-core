@@ -1,4 +1,4 @@
-import { MPBounds, MPRouteLeg, MPBoundsParams, MPRouteLegParams } from "../../index";
+import { MPBounds, MPRouteLeg, MPBoundsParams, MPRouteLegParams } from "./index";
 
 /**
  * A route from a origin to a destination broken up into {@link legs}.

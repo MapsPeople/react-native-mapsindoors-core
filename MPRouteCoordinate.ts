@@ -1,4 +1,4 @@
-import MPRouteStep from "../../index";
+import MPRouteStep from "./index";
 
 /**
  * A coordinate used for routing, it is contained within a {@link MPRouteStep}.

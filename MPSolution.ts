@@ -1,4 +1,4 @@
-import { MPSolutionConfig } from "../../index";
+import { MPSolutionConfig } from "./index";
 import { resolveLanguageTag } from "./MPLanguageTag";
 import MPPOIType from "./MPPOIType";
 import MPUtils from "./MPUtils";

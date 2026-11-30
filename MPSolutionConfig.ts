@@ -1,4 +1,4 @@
-import { MPCollisionHandling, MPSettings3D } from "../../index";
+import { MPCollisionHandling, MPSettings3D } from "./index";
 import MPLocationSettings from "./MPLocationSettings";
 import MPUtils from "./MPUtils";
 

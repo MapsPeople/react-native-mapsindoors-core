@@ -1,5 +1,5 @@
 import { NativeModules } from 'react-native';
-import { MPGeometry, MPPoint, MPCollisionHandling } from '../../index';
+import { MPGeometry, MPPoint, MPCollisionHandling } from './index';
 const { UtilsModule } = NativeModules;
 
 /**

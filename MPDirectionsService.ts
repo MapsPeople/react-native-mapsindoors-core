@@ -1,5 +1,5 @@
 import { NativeModules } from 'react-native';
-import { MPError, MPPoint, MPRoute, MPHighway } from "../../index";
+import { MPError, MPPoint, MPRoute, MPHighway } from "./index";
 import { attachNativeRoute } from './RouteHandles';
 
 const { DirectionsService } = NativeModules;

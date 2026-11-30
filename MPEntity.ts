@@ -1,4 +1,4 @@
-import { MPPoint } from "../../index";
+import { MPPoint } from "./index";
 
 /**
  * An interface describing trivial properties of a MapsIndoors geographical entities.

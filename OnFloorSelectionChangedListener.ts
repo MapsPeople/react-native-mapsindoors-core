@@ -1,4 +1,4 @@
-import { MPFloor } from '../../index';
+import { MPFloor } from './index';
 
 /**
  * Listener that is invoked when the active floor is changed.

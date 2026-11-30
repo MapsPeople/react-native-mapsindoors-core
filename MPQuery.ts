@@ -1,4 +1,4 @@
-import { MPPoint, MPLocationPropertyNames } from "../../index";
+import { MPPoint, MPLocationPropertyNames } from "./index";
 
 /**
  * A collection of query parameters used to query entities in MapsIndoors.

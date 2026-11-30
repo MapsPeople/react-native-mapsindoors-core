@@ -1,4 +1,4 @@
-import { MPDisplayRule } from "../../index";
+import { MPDisplayRule } from "./index";
 
 /**
  * Special {@link MPDisplayRule}s that govern specific scenarios

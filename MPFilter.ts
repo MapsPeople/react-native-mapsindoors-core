@@ -1,4 +1,4 @@
-import { MPBounds, MPLocation } from "../../index";
+import { MPBounds, MPLocation } from "./index";
 
 /**
  * A filter that can be applied during search, this will limit the returned {@link MPEntity}s to those that

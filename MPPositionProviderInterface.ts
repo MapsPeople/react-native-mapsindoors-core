@@ -1,4 +1,4 @@
-import { OnPositionUpdateListener, MPPositionResultInterface } from "../../index";
+import { OnPositionUpdateListener, MPPositionResultInterface } from "./index";
 
 /**
  * Interface for added a position provider to the SDK.

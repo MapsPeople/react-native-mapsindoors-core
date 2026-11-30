@@ -1,4 +1,4 @@
-import MPCameraEventListener from "../../index"
+import MPCameraEventListener from "./index"
 
 /**
  * Possible events that a {@link MPCameraEventListener} can recieve.

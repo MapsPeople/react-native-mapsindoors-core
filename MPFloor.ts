@@ -1,5 +1,5 @@
 import MPEntity from "./MPEntity";
-import { MPMultiPolygon, MPMultiPolygonParams, MPBounds, MPPoint, MPBuilding } from "../../index";
+import { MPMultiPolygon, MPMultiPolygonParams, MPBounds, MPPoint, MPBuilding } from "./index";
 import { Platform } from "react-native";
 
 /**
